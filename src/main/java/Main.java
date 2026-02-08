@@ -38,6 +38,8 @@ public class Main {
                 System.out.println("Give a number to print to: ");
                 int num = scan.nextInt();
 
+                use.printTo(num);
+
             }else if(input == 4){
                 System.out.println("Give a number from 1-7: ");
                 int num = scan.nextInt();
@@ -62,5 +64,10 @@ public class Main {
             System.out.println(num + " is an Even number");
         else
             System.out.println(num + " is an Odd number");
+    }
+
+    public void printTo(int num){
+        for(int i = 1; i <= num; i++)
+            System.out.println(i);
     }
 }
