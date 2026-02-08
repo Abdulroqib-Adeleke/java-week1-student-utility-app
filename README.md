@@ -34,6 +34,7 @@ The application provides multiple utility functions through a menu-driven interf
 3. Print numbers from 1 to N
 4. Display day of the week
 5. Exit
+
 Enter your choice:
 
 ---
