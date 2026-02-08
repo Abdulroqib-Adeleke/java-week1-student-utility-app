@@ -4,6 +4,8 @@ public class Main {
 
     public static void main(String[] args) {
 
+        Main use = new Main();
+
         Scanner scan = new Scanner(System.in);
 
         while(true){
@@ -24,11 +26,13 @@ public class Main {
                 System.out.println("Give second number: ");
                 int second = scan.nextInt();
 
-                addTwoNumbers(first, second);
+                use.addTwoNumbers(first, second);
 
             }else if(input == 2){
                 System.out.println("Give the number to be checked: ");
                 int num = scan.nextInt();
+
+                use.evenOrOdd(num);
 
             } else if(input == 3){
                 System.out.println("Give a number to print to: ");
@@ -48,8 +52,15 @@ public class Main {
         scan.close();
     }
 
-    public static void addTwoNumbers(int first, int second){
+    public void addTwoNumbers(int first, int second){
         int sum = first + second;
         System.out.println("Sum of " + first + " + " + second + " is: " + sum);
+    }
+
+    public void evenOrOdd(int num){
+        if(num % 2 == 0)
+            System.out.println(num + " is an Even number");
+        else
+            System.out.println(num + " is an Odd number");
     }
 }
