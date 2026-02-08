@@ -24,6 +24,8 @@ public class Main {
                 System.out.println("Give second number: ");
                 int second = scan.nextInt();
 
+                addTwoNumbers(first, second);
+
             }else if(input == 2){
                 System.out.println("Give the number to be checked: ");
                 int num = scan.nextInt();
@@ -44,5 +46,10 @@ public class Main {
         }
 
         scan.close();
+    }
+
+    public static void addTwoNumbers(int first, int second){
+        int sum = first + second;
+        System.out.println("Sum of " + first + " + " + second + " is: " + sum);
     }
 }
